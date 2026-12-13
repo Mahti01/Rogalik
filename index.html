@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#070e11">
+<title>Печать Бездны · Novix</title>
+<link rel="icon" href="assets/seal.svg">
+<link rel="preload" href="assets/cover.webp" as="image">
+<link rel="preload" href="assets/floor.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script defer src="game.js"></script>
+</head>
+<body>
+<main id="game">
+<div id="field" hidden>
+<canvas id="world"></canvas><canvas id="effects"></canvas>
+<div id="hud">
+ <div class="vitals"><div id="face" class="portrait"></div><div class="bars"><div id="hp"><b></b><span></span></div><div id="xp"><b></b></div><div id="lv"></div></div></div>
+ <div class="timer"><strong id="time">00:00</strong><small id="until"></small></div>
+ <div class="battle-tools"><div id="kills"></div><button class="round" data-action="pause" aria-label="Пауза" data-icon="pause"></button></div>
+ <div id="bosshp" hidden><span></span><i><b></b></i></div>
+ <div id="slots"></div><div id="tip"></div><div id="joystick" hidden><i></i></div>
+</div>
+</div>
+<section id="home">
+ <div class="art"></div><div id="sparks"></div>
+ <header><div class="brand"><svg viewBox="0 0 42 46" fill="currentColor"><path d="M2 5l8 3 19 24V10l7-5v34l-8 3L9 17v18l-7 5zM16 5l5 4 5-4-5 12zm0 32 5-3 5 7-5 4z"/></svg>NOVIX</div>
+ <div class="tools">
+  <button class="round" data-action="sound" aria-label="Звук"></button>
+  <button class="round" data-action="settings" data-icon="gear" aria-label="Настройки"></button>
+  <button class="round" data-action="full" data-icon="full" aria-label="На весь экран"></button>
+ </div></header>
+ <div class="menu">
+ <div class="logo">
+  <div class="ornament"><i></i><img src="assets/seal.svg" alt=""><i></i></div>
+  <h1><span>Печать</span><span>Бездны</span></h1>
+  <div class="divider"><i></i></div>
+ </div>
+ <div class="menu-actions">
+  <button data-action="continue" class="major" hidden>Продолжить</button>
+  <button data-action="select" class="major" data-icon="swords">Начать игру</button>
+  <button data-action="legacy" class="link" data-icon="diamond">Наследие</button>
+  <button data-action="guide" class="link" data-icon="book">Как играть</button>
+ </div>
+ </div>
+ <footer><span>v0.1</span><span id="best"></span></footer>
+</section>
+<section id="overlay" hidden><div id="modal"></div></section>
+</main>
+</body></html>

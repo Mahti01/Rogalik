@@ -1,0 +1,8 @@
+{
+  "name":"novix-abyss",
+  "private":true,
+  "type":"module",
+  "scripts":{"build":"esbuild src/main.js --bundle --minify --outfile=game.js","test":"node test.mjs"},
+  "dependencies":{"three":"0.180.0"},
+  "devDependencies":{"esbuild":"0.28.2"}
+}
